@@ -1,0 +1,8 @@
+{"prompt": "water the plants today", "completion": "{\"list\": \"home\", \"priority\": \"high\"}"}
+{'prompt': 'buy bread', 'completion': 'shopping'}
+{"prompt": "call mum on Sunday"}
+{"prompt": "", "completion": "{\"list\": \"home\", \"priority\": \"low\"}"}
+{"prompt": "pay rent today", "completion": {"list": "admin", "priority": "high"}}
+{"prompt": "book a check-up", "completion": "{\"list\": \"health\", \"priority\": \"low\"}"}
+{"prompt": "book a check-up", "completion": "{\"list\": \"admin\", \"priority\": \"high\"}"}
+"just some text"

@@ -1,0 +1,10 @@
+[
+  {
+    "prompt": "water the plants today",
+    "completion": "{\"list\": \"home\", \"priority\": \"high\"}"
+  },
+  {
+    "prompt": "book a check-up",
+    "completion": "{\"list\": \"health\", \"priority\": \"low\"}"
+  }
+]
