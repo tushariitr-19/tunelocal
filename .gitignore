@@ -35,8 +35,3 @@ htmlcov/
 .DS_Store
 .idea/
 .vscode/
-
-# Local working notes for Claude Code
-CLAUDE.md
-CLAUDE.local.md
-.claude/
