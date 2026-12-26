@@ -1,0 +1,32 @@
+<svg viewBox="0 0 960 396" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>Share of 96 unseen notes answered correctly, original and tuned model</title>
+<desc>List correct: original 75%, tuned 95%. Priority correct: original 53%, tuned 100%. Fully correct: original 44%, tuned 95%.</desc>
+<rect x="0.5" y="0.5" width="959" height="395" rx="14" fill="#ffffff" stroke="#dde3e8"/>
+<text x="32" y="50" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="23" font-weight="700" fill="#1f2933" letter-spacing="-0.4">Fully correct answers: 44% before, 95% after</text>
+<text x="32" y="78" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#5b6773">Same model, same instructions, same 96 unseen notes</text>
+<rect x="32" y="101" width="13" height="13" rx="3.5" fill="#c8743c"/>
+<text x="53" y="113" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#1f2933">Original</text>
+<rect x="134" y="101" width="13" height="13" rx="3.5" fill="#006f94"/>
+<text x="155" y="113" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#1f2933">Tuned</text>
+<text x="32" y="169" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2933">Fully correct</text>
+<rect x="192" y="140" width="660" height="22" rx="4" fill="#eef1f4"/>
+<path d="M192 140h284.8a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-284.8z" fill="#c8743c"/>
+<text x="868" y="157" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#1f2933">44%</text>
+<rect x="192" y="164" width="660" height="22" rx="4" fill="#eef1f4"/>
+<path d="M192 164h621.6a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-621.6z" fill="#006f94"/>
+<text x="868" y="181" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2933">95%</text>
+<text x="32" y="251" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#1f2933">Priority correct</text>
+<rect x="192" y="222" width="660" height="22" rx="4" fill="#eef1f4"/>
+<path d="M192 222h346.6a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-346.6z" fill="#c8743c"/>
+<text x="868" y="239" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#1f2933">53%</text>
+<rect x="192" y="246" width="660" height="22" rx="4" fill="#eef1f4"/>
+<path d="M192 246h656.0a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-656.0z" fill="#006f94"/>
+<text x="868" y="263" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2933">100%</text>
+<text x="32" y="333" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#1f2933">List correct</text>
+<rect x="192" y="304" width="660" height="22" rx="4" fill="#eef1f4"/>
+<path d="M192 304h491.0a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-491.0z" fill="#c8743c"/>
+<text x="868" y="321" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#1f2933">75%</text>
+<rect x="192" y="328" width="660" height="22" rx="4" fill="#eef1f4"/>
+<path d="M192 328h621.6a4 4 0 0 1 4 4v14a4 4 0 0 1 -4 4h-621.6z" fill="#006f94"/>
+<text x="868" y="345" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2933">95%</text>
+</svg>

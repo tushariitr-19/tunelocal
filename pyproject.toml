@@ -6,6 +6,7 @@ build-backend = "hatchling.build"
 name = "tunelocal"
 dynamic = ["version"]
 description = "Fine-tune a small LLM on your own examples, locally on your Mac, and see if it actually improved."
+readme = "README.md"
 requires-python = ">=3.11"
 license = "Apache-2.0"
 license-files = ["LICENSE"]
