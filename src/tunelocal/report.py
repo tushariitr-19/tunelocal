@@ -4,8 +4,18 @@ from collections.abc import Sequence
 
 from tunelocal.data import Report
 from tunelocal.evaluate import Answer, Scores
+from tunelocal.train import TrainingResult
 
 WRONG_ANSWERS_SHOWN = 5
+
+
+def print_training(result: TrainingResult) -> None:
+    losses = result.log.validation_loss
+    print(
+        f"\nKept the version from step {result.kept_step} of {result.steps}, "
+        f"with the lowest validation loss: {losses[result.kept_step]:.3f}"
+    )
+    print(f"Peak memory: {result.log.peak_memory_gb:.1f} GB\n")
 
 
 def print_scores(scores: Scores) -> None:

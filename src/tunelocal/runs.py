@@ -12,6 +12,7 @@ from tunelocal.data import Example
 from tunelocal.errors import UserError
 from tunelocal.evaluate import Answer, Scores
 from tunelocal.split import Split
+from tunelocal.train import TrainingResult
 
 
 def create_run_folder(parent: Path, kind: str) -> Path:
@@ -28,6 +29,11 @@ def save_inputs(folder: Path, config: Config, split: Split) -> None:
     _write_json(folder / "config.json", asdict(config))
     for name, examples in asdict(split).items():
         _write_jsonl(folder / "split" / f"{name}.jsonl", examples)
+
+
+def save_training(folder: Path, result: TrainingResult) -> None:
+    log = asdict(result.log)
+    _write_json(folder / "training.json", {"kept_step": result.kept_step, **log})
 
 
 def save_scores(folder: Path, scores: Scores, answers: Iterable[Answer]) -> None:

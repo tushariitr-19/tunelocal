@@ -25,3 +25,16 @@ The deadline decides the priority, not the tone: "urgent" without a date is low.
 If the note is about buying something, the list is always shopping.
 If there are two tasks, sort the one that is due first.
 """
+
+[training]
+# How many times the model goes through the training examples.
+passes = 3
+
+# How big each learning step is. Lower it if the validation loss jumps around.
+learning_rate = 0.0001
+
+# How many examples it studies per step. Lower it to use less memory.
+batch_size = 4
+
+# Slower, but uses less memory. Try this on a Mac with little memory.
+save_memory = false

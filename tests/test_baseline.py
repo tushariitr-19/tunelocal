@@ -4,7 +4,7 @@ from pathlib import Path
 
 import pytest
 
-from tunelocal import cli
+from tunelocal import cli, commands
 from tunelocal.backend import load_model
 from tunelocal.errors import UserError
 
@@ -29,7 +29,7 @@ def project(tmp_path: Path) -> Path:
 @pytest.fixture
 def model(monkeypatch: pytest.MonkeyPatch) -> FakeModel:
     fake = FakeModel()
-    monkeypatch.setattr(cli, "load_model", lambda name: fake)
+    monkeypatch.setattr(commands, "load_model", lambda name: fake)
     return fake
 
 
@@ -83,7 +83,7 @@ def test_stopping_with_ctrl_c_is_not_a_crash(
     def interrupt(name: str) -> None:
         raise KeyboardInterrupt
 
-    monkeypatch.setattr(cli, "load_model", interrupt)
+    monkeypatch.setattr(commands, "load_model", interrupt)
 
     assert cli.main(["baseline", str(project / "data.jsonl")]) == 130
     assert "Stopped." in capsys.readouterr().err
