@@ -66,6 +66,22 @@ def check_dataset(path: Path) -> Report:
     return Report(examples, problems)
 
 
+def remove_duplicates(examples: Iterable[Example]) -> list[Example]:
+    """Keep the first of each set of identical examples."""
+    unique: dict[tuple[str, str], Example] = {}
+    for example in examples:
+        unique.setdefault(_identity(example), example)
+    return list(unique.values())
+
+
+def parse_json(text: str) -> Any:
+    """Return the parsed value, or None if the text is not valid JSON."""
+    try:
+        return json.loads(text)
+    except json.JSONDecodeError:
+        return None
+
+
 def _read_text(path: Path) -> str:
     try:
         text = path.read_text(encoding="utf-8-sig")
@@ -195,14 +211,9 @@ def _find_conflicts(examples: Iterable[Example]) -> list[Problem]:
     ]
 
 
-def _find_duplicates(examples: Iterable[Example]) -> list[Problem]:
-    seen: set[tuple[str, str]] = set()
-    repeats: list[int] = []
-    for example in examples:
-        key = (_normalize(example.prompt), _normalize_completion(example.completion))
-        if key in seen:
-            repeats.append(example.line)
-        seen.add(key)
+def _find_duplicates(examples: Sequence[Example]) -> list[Problem]:
+    kept = {example.line for example in remove_duplicates(examples)}
+    repeats = [example.line for example in examples if example.line not in kept]
     if not repeats:
         return []
     return [
@@ -259,7 +270,7 @@ def _count_labels(examples: Iterable[Example]) -> dict[str, Counter[str]]:
     """Count the values of each JSON field, or whole answers when they are not JSON objects."""
     counts: dict[str, Counter[str]] = defaultdict(Counter)
     for example in examples:
-        answer = _parse_json(example.completion)
+        answer = parse_json(example.completion)
         if isinstance(answer, dict):
             for field, value in answer.items():
                 counts[f'"{field}" values'][json.dumps(value, ensure_ascii=False)] += 1
@@ -268,21 +279,18 @@ def _count_labels(examples: Iterable[Example]) -> dict[str, Counter[str]]:
     return counts
 
 
+def _identity(example: Example) -> tuple[str, str]:
+    return _normalize(example.prompt), _normalize_completion(example.completion)
+
+
 def _normalize(text: str) -> str:
     return " ".join(text.split())
 
 
 def _normalize_completion(completion: str) -> str:
     """Make JSON answers that differ only in spacing or key order compare as equal."""
-    answer = _parse_json(completion)
+    answer = parse_json(completion)
     return _normalize(completion) if answer is None else json.dumps(answer, sort_keys=True)
-
-
-def _parse_json(text: str) -> Any:
-    try:
-        return json.loads(text)
-    except json.JSONDecodeError:
-        return None
 
 
 def _plural(count: int, word: str) -> str:

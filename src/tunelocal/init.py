@@ -3,10 +3,10 @@
 from importlib.resources import files
 from pathlib import Path
 
+from tunelocal.config import CONFIG_FILE
 from tunelocal.errors import UserError
 
 DATA_FILE = "data.jsonl"
-CONFIG_FILE = "tunelocal.toml"
 
 
 def create_sample_project(directory: Path) -> list[Path]:
