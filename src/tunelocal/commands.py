@@ -1,17 +1,33 @@
 """What each command does, step by step."""
 
 import argparse
+from collections.abc import Sequence
 from dataclasses import replace
 from pathlib import Path
 
 from tunelocal.backend import Model, load_model
+from tunelocal.compare import compare_answers
 from tunelocal.config import CONFIG_FILE, Config, load_config
-from tunelocal.data import check_dataset, remove_duplicates
+from tunelocal.data import Example, check_dataset, remove_duplicates
 from tunelocal.errors import UserError
 from tunelocal.evaluate import score_answers
 from tunelocal.init import create_sample_project
-from tunelocal.report import print_report, print_scores, print_training, print_wrong_answers
-from tunelocal.runs import create_run_folder, save_inputs, save_scores, save_training
+from tunelocal.report import (
+    print_comparison,
+    print_report,
+    print_scores,
+    print_training,
+    print_wrong_answers,
+)
+from tunelocal.runs import (
+    create_run_folder,
+    find_latest_training_run,
+    load_training_run,
+    save_comparison,
+    save_inputs,
+    save_scores,
+    save_training,
+)
 from tunelocal.split import Split, split_examples
 from tunelocal.train import fine_tune
 
@@ -63,6 +79,25 @@ def run_train(args: argparse.Namespace) -> int:
     return 0
 
 
+def run_compare(args: argparse.Namespace) -> int:
+    run = load_training_run(args.run_folder or find_latest_training_run(args.project))
+    print(f"Comparing on {len(run.test)} test examples from {run.folder.name}")
+
+    # One model at a time, so that only one is in memory.
+    instructions = run.config.instructions
+    print(f"\nOriginal model: {run.config.model}")
+    original = _ask(load_model(run.config.model), instructions, run.test)
+    print("\nTuned model: the same model with your adapter")
+    tuned = _ask(load_model(run.config.model, run.adapter), instructions, run.test)
+    comparison = compare_answers(score_answers(run.test, original), score_answers(run.test, tuned))
+
+    folder = create_run_folder(run.folder.parent.parent, "compare")
+    save_comparison(folder, run, comparison)
+    print_comparison(comparison)
+    print(f"\nSaved to {folder}")
+    return 0
+
+
 def _read_config(args: argparse.Namespace) -> Config:
     config = load_config(args.config or args.data.parent / CONFIG_FILE)
     return replace(config, model=args.model) if args.model else config
@@ -81,14 +116,20 @@ def _read_split(data: Path) -> Split:
 
 
 def _score_validation(name: str, model: Model, config: Config, split: Split, folder: Path) -> None:
-    texts = []
-    for number, example in enumerate(split.validation, start=1):
-        print(f"\rScoring {number} of {len(split.validation)}", end="", flush=True)
-        texts.append(model.answer(config.instructions, example.prompt))
+    texts = _ask(model, config.instructions, split.validation)
     scores, answers = score_answers(split.validation, texts)
     save_scores(folder, scores, answers)
 
-    print(f"\n\n{name} on the validation examples")
+    print(f"\n{name} on the validation examples")
     print_scores(scores)
     print_wrong_answers(answers)
     print(f"\nSaved to {folder}")
+
+
+def _ask(model: Model, instructions: str, examples: Sequence[Example]) -> list[str]:
+    texts = []
+    for number, example in enumerate(examples, start=1):
+        print(f"\rAnswering {number} of {len(examples)}", end="", flush=True)
+        texts.append(model.answer(instructions, example.prompt))
+    print()
+    return texts
