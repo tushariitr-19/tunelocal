@@ -1,0 +1,27 @@
+# Settings for tunelocal. Edit this file to match your own data.
+
+# The model to fine-tune, as named on Hugging Face. It is downloaded on first use.
+model = "mlx-community/Qwen2.5-1.5B-Instruct-4bit"
+
+# Sent with every example, to both the original and the tuned model, so that
+# the comparison is fair. Describe the task and every label you allow.
+instructions = """
+Sort the to-do note. Reply with only a JSON object in this format:
+{"list": "<list>", "priority": "<priority>"}
+
+Lists:
+- shopping: anything to buy
+- home: cleaning, cooking, repairs and garden
+- health: doctor, dentist, medicine, exercise and sleep
+- admin: bills, forms, documents, money and travel bookings
+- people: calls, visits, messages and plans with family and friends
+
+Priorities:
+- high: overdue, or due today or tomorrow
+- medium: due later this week, in the next few days, or on a named day such as Friday
+- low: no deadline, or a deadline further away than that
+
+The deadline decides the priority, not the tone: "urgent" without a date is low.
+If the note is about buying something, the list is always shopping.
+If there are two tasks, sort the one that is due first.
+"""

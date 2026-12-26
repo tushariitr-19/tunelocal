@@ -1,0 +1,480 @@
+{"prompt": "missed my vaccine appointment last week, rebook it", "completion": "{\"list\": \"health\", \"priority\": \"high\"}"}
+{"prompt": "send the baby congratulations, I should have done it weeks ago", "completion": "{\"list\": \"people\", \"priority\": \"high\"}"}
+{"prompt": "New bike lock needed by tomorrow morning.", "completion": "{\"list\": \"shopping\", \"priority\": \"high\"}"}
+{"prompt": "visit my cousin in Canada one day", "completion": "{\"list\": \"people\", \"priority\": \"low\"}"}
+{"prompt": "RSVP for the party by Thursday", "completion": "{\"list\": \"people\", \"priority\": \"medium\"}"}
+{"prompt": "arrange a football match, dads against kids", "completion": "{\"list\": \"people\", \"priority\": \"low\"}"}
+{"prompt": "ask about allergy tests someday", "completion": "{\"list\": \"health\", \"priority\": \"low\"}"}
+{"prompt": "make an appointment at the town hall this week", "completion": "{\"list\": \"admin\", \"priority\": \"medium\"}"}
+{"prompt": "the recycling was supposed to go out yesterday", "completion": "{\"list\": \"home\", \"priority\": \"high\"}"}
+{"prompt": "clean behind the fridge by the weekend", "completion": "{\"list\": \"home\", \"priority\": \"medium\"}"}
+{"prompt": "playdate for the twins on Monday", "completion": "{\"list\": \"people\", \"priority\": \"medium\"}"}
+{"prompt": "get a spare key ring", "completion": "{\"list\": \"shopping\", \"priority\": \"low\"}"}
+{"prompt": "answer Jo's message, she needs to know by tomorrow", "completion": "{\"list\": \"people\", \"priority\": \"high\"}"}
+{"prompt": "buy a birthday cake for tomorrow", "completion": "{\"list\": \"shopping\", \"priority\": \"high\"}"}
+{"prompt": "grow our own herbs", "completion": "{\"list\": \"home\", \"priority\": \"low\"}"}
+{"prompt": "passport runs out next year, renew it before then", "completion": "{\"list\": \"admin\", \"priority\": \"low\"}"}
+{"prompt": "split the holiday costs and send them round by Sunday", "completion": "{\"list\": \"admin\", \"priority\": \"medium\"}"}
+{"prompt": "throw a housewarming once everything is unpacked", "completion": "{\"list\": \"people\", \"priority\": \"low\"}"}
+{"prompt": "eggs, flour and butter for tomorrow's pancakes", "completion": "{\"list\": \"shopping\", \"priority\": \"high\"}"}
+{"prompt": "Write a thank-you note to Grandma by Sunday.", "completion": "{\"list\": \"people\", \"priority\": \"medium\"}"}
+{"prompt": "back up the laptop sometime", "completion": "{\"list\": \"admin\", \"priority\": \"low\"}"}
+{"prompt": "clean the barbecue before the weekend", "completion": "{\"list\": \"home\", \"priority\": \"medium\"}"}
+{"prompt": "physio said to come back in three months", "completion": "{\"list\": \"health\", \"priority\": \"low\"}"}
+{"prompt": "label the jars in the pantry", "completion": "{\"list\": \"home\", \"priority\": \"low\"}"}
+{"prompt": "make jam this weekend with all those plums", "completion": "{\"list\": \"home\", \"priority\": \"medium\"}"}
+{"prompt": "work out what we spend on streaming", "completion": "{\"list\": \"admin\", \"priority\": \"low\"}"}
+{"prompt": "water the plants today, they're nearly dead", "completion": "{\"list\": \"home\", \"priority\": \"high\"}"}
+{"prompt": "book the hotel for the trip this week, prices go up on Sunday", "completion": "{\"list\": \"admin\", \"priority\": \"medium\"}"}
+{"prompt": "let the electrician in at noon today", "completion": "{\"list\": \"home\", \"priority\": \"high\"}"}
+{"prompt": "a second monitor would be handy", "completion": "{\"list\": \"shopping\", \"priority\": \"low\"}"}
+{"prompt": "drive my parents to the airport tomorrow", "completion": "{\"list\": \"people\", \"priority\": \"high\"}"}
+{"prompt": "order the swimming goggles today so they come in time", "completion": "{\"list\": \"shopping\", \"priority\": \"high\"}"}
+{"prompt": "be better at remembering birthdays", "completion": "{\"list\": \"people\", \"priority\": \"low\"}"}
+{"prompt": "learn to bake sourdough", "completion": "{\"list\": \"home\", \"priority\": \"low\"}"}
+{"prompt": "baby shower gift, needed by Sunday", "completion": "{\"list\": \"shopping\", \"priority\": \"medium\"}"}
+{"prompt": "wash the car seat covers this week", "completion": "{\"list\": \"home\", \"priority\": \"medium\"}"}
+{"prompt": "sort my pill box this weekend", "completion": "{\"list\": \"health\", \"priority\": \"medium\"}"}
+{"prompt": "Buy a phone charger today, the old one died.", "completion": "{\"list\": \"shopping\", \"priority\": \"high\"}"}
+{"prompt": "return the library books by Saturday", "completion": "{\"list\": \"admin\", \"priority\": \"medium\"}"}
+{"prompt": "Clean the spare room, guests arrive tomorrow.", "completion": "{\"list\": \"home\", \"priority\": \"high\"}"}
+{"prompt": "Tidy the garage this weekend.", "completion": "{\"list\": \"home\", \"priority\": \"medium\"}"}
+{"prompt": "Get the attic ladder fixed by Tuesday.", "completion": "{\"list\": \"home\", \"priority\": \"medium\"}"}
+{"prompt": "have the old school friends over some day", "completion": "{\"list\": \"people\", \"priority\": \"low\"}"}
+{"prompt": "Go camping with my brother sometime.", "completion": "{\"list\": \"people\", \"priority\": \"low\"}"}
+{"prompt": "call the dentist sometime this week", "completion": "{\"list\": \"health\", \"priority\": \"medium\"}"}
+{"prompt": "candles and matches for tonight's dinner", "completion": "{\"list\": \"shopping\", \"priority\": \"high\"}"}
+{"prompt": "try that lasagne recipe", "completion": "{\"list\": \"home\", \"priority\": \"low\"}"}
+{"prompt": "urgent!!! tidy my inbox", "completion": "{\"list\": \"admin\", \"priority\": \"low\"}"}
+{"prompt": "urgent: find a better place for the shoes", "completion": "{\"list\": \"home\", \"priority\": \"low\"}"}
+{"prompt": "Buy a bigger suitcase for the trip next year.", "completion": "{\"list\": \"shopping\", \"priority\": \"low\"}"}
+{"prompt": "upload the photos for the application this evening", "completion": "{\"list\": \"admin\", \"priority\": \"high\"}"}
+{"prompt": "start yoga at some point", "completion": "{\"list\": \"health\", \"priority\": \"low\"}"}
+{"prompt": "snacks for the train tomorrow", "completion": "{\"list\": \"shopping\", \"priority\": \"high\"}"}
+{"prompt": "plan something fun with the kids for the weekend", "completion": "{\"list\": \"people\", \"priority\": \"medium\"}"}
+{"prompt": "check if we can get a cheaper phone contract", "completion": "{\"list\": \"admin\", \"priority\": \"low\"}"}
+{"prompt": "Host a dinner with a theme, could be fun.", "completion": "{\"list\": \"people\", \"priority\": \"low\"}"}
+{"prompt": "iron a shirt for tomorrow", "completion": "{\"list\": \"home\", \"priority\": \"high\"}"}
+{"prompt": "start a book club with the neighbours", "completion": "{\"list\": \"people\", \"priority\": \"low\"}"}
+{"prompt": "patch the hole in the fence within the next few days", "completion": "{\"list\": \"home\", \"priority\": \"medium\"}"}
+{"prompt": "think of a nice tradition for the kids", "completion": "{\"list\": \"people\", \"priority\": \"low\"}"}
+{"prompt": "maybe try swimming lessons", "completion": "{\"list\": \"health\", \"priority\": \"low\"}"}
+{"prompt": "Get matching mugs one day.", "completion": "{\"list\": \"shopping\", \"priority\": \"low\"}"}
+{"prompt": "I must plan a reunion some time, but call Aunt Rosa back today", "completion": "{\"list\": \"people\", \"priority\": \"high\"}"}
+{"prompt": "brunch with the running group on Saturday", "completion": "{\"list\": \"people\", \"priority\": \"medium\"}"}
+{"prompt": "mop up the hallway now before someone slips", "completion": "{\"list\": \"home\", \"priority\": \"high\"}"}
+{"prompt": "new wallet, this one is falling apart", "completion": "{\"list\": \"shopping\", \"priority\": \"low\"}"}
+{"prompt": "write Zoe's birthday message by Wednesday", "completion": "{\"list\": \"people\", \"priority\": \"medium\"}"}
+{"prompt": "bake bread for Saturday's lunch", "completion": "{\"list\": \"home\", \"priority\": \"medium\"}"}
+{"prompt": "christmas lights for next december", "completion": "{\"list\": \"shopping\", \"priority\": \"low\"}"}
+{"prompt": "Phone the broadband company on Monday.", "completion": "{\"list\": \"admin\", \"priority\": \"medium\"}"}
+{"prompt": "take the washing in before it rains this afternoon", "completion": "{\"list\": \"home\", \"priority\": \"high\"}"}
+{"prompt": "wrapping paper!! party is tomorrow", "completion": "{\"list\": \"shopping\", \"priority\": \"high\"}"}
+{"prompt": "sand the table by Saturday so I can paint it", "completion": "{\"list\": \"home\", \"priority\": \"medium\"}"}
+{"prompt": "replace the scratched frying pan sometime", "completion": "{\"list\": \"shopping\", \"priority\": \"low\"}"}
+{"prompt": "It'd be good to go paperless, but the water bill is due tomorrow", "completion": "{\"list\": \"admin\", \"priority\": \"high\"}"}
+{"prompt": "wash the football kit tonight, match tomorrow", "completion": "{\"list\": \"home\", \"priority\": \"high\"}"}
+{"prompt": "get cat food tonight, last tin is gone", "completion": "{\"list\": \"shopping\", \"priority\": \"high\"}"}
+{"prompt": "sort out the holiday insurance before we leave on Sunday", "completion": "{\"list\": \"admin\", \"priority\": \"medium\"}"}
+{"prompt": "put the eye drops in tonight", "completion": "{\"list\": \"health\", \"priority\": \"high\"}"}
+{"prompt": "find a penfriend for my daughter", "completion": "{\"list\": \"people\", \"priority\": \"low\"}"}
+{"prompt": "call my sister this week", "completion": "{\"list\": \"people\", \"priority\": \"medium\"}"}
+{"prompt": "last day to register for the exam is today", "completion": "{\"list\": \"admin\", \"priority\": \"high\"}"}
+{"prompt": "THIS KITCHEN IS HORRIBLE, we need to redo it", "completion": "{\"list\": \"home\", \"priority\": \"low\"}"}
+{"prompt": "my filing system is a CATASTROPHE", "completion": "{\"list\": \"admin\", \"priority\": \"low\"}"}
+{"prompt": "tell the neighbours today that we're having a party tonight", "completion": "{\"list\": \"people\", \"priority\": \"high\"}"}
+{"prompt": "Start a spreadsheet for spending.", "completion": "{\"list\": \"admin\", \"priority\": \"low\"}"}
+{"prompt": "babysit for Leo tomorrow evening", "completion": "{\"list\": \"people\", \"priority\": \"high\"}"}
+{"prompt": "Have a proper talk with my brother this weekend, nothing dramatic.", "completion": "{\"list\": \"people\", \"priority\": \"medium\"}"}
+{"prompt": "ring grandma this evening, she's been waiting", "completion": "{\"list\": \"people\", \"priority\": \"high\"}"}
+{"prompt": "plan a surprise party for next spring", "completion": "{\"list\": \"people\", \"priority\": \"low\"}"}
+{"prompt": "record Grandma telling her stories", "completion": "{\"list\": \"people\", \"priority\": \"low\"}"}
+{"prompt": "flu jab was due last month", "completion": "{\"list\": \"health\", \"priority\": \"high\"}"}
+{"prompt": "sun cream for the beach tomorrow", "completion": "{\"list\": \"shopping\", \"priority\": \"high\"}"}
+{"prompt": "run 5k by Sunday", "completion": "{\"list\": \"health\", \"priority\": \"medium\"}"}
+{"prompt": "MUST HAVE that espresso machine", "completion": "{\"list\": \"shopping\", \"priority\": \"low\"}"}
+{"prompt": "pick up my sister from the station at 6 today", "completion": "{\"list\": \"people\", \"priority\": \"high\"}"}
+{"prompt": "I'd love a new sofa one day but first get toilet roll today", "completion": "{\"list\": \"shopping\", \"priority\": \"high\"}"}
+{"prompt": "say sorry to Tom today", "completion": "{\"list\": \"people\", \"priority\": \"high\"}"}
+{"prompt": "the filter was due to be changed last month", "completion": "{\"list\": \"home\", \"priority\": \"high\"}"}
+{"prompt": "ring the bank this week about the new card", "completion": "{\"list\": \"admin\", \"priority\": \"medium\"}"}
+{"prompt": "try a vegetarian month", "completion": "{\"list\": \"health\", \"priority\": \"low\"}"}
+{"prompt": "get my blood pressure checked this week", "completion": "{\"list\": \"health\", \"priority\": \"medium\"}"}
+{"prompt": "turn the box room into an office some day", "completion": "{\"list\": \"home\", \"priority\": \"low\"}"}
+{"prompt": "plant an apple tree next autumn", "completion": "{\"list\": \"home\", \"priority\": \"low\"}"}
+{"prompt": "the road tax ran out yesterday", "completion": "{\"list\": \"admin\", \"priority\": \"high\"}"}
+{"prompt": "I NEED NEW CURTAINS!!! these are so ugly", "completion": "{\"list\": \"shopping\", \"priority\": \"low\"}"}
+{"prompt": "meal plan for the week, do it by Sunday", "completion": "{\"list\": \"health\", \"priority\": \"medium\"}"}
+{"prompt": "join a choir to meet people", "completion": "{\"list\": \"people\", \"priority\": \"low\"}"}
+{"prompt": "let the in-laws know our plans by Monday", "completion": "{\"list\": \"people\", \"priority\": \"medium\"}"}
+{"prompt": "get back into cycling", "completion": "{\"list\": \"health\", \"priority\": \"low\"}"}
+{"prompt": "get someone to look at the washing machine this week", "completion": "{\"list\": \"home\", \"priority\": \"medium\"}"}
+{"prompt": "invite the last two guests today", "completion": "{\"list\": \"people\", \"priority\": \"high\"}"}
+{"prompt": "the shelf fell down, put it back up today", "completion": "{\"list\": \"home\", \"priority\": \"high\"}"}
+{"prompt": "goodbye breakfast for Ben tomorrow", "completion": "{\"list\": \"people\", \"priority\": \"high\"}"}
+{"prompt": "Fix the front door lock today, it won't close.", "completion": "{\"list\": \"home\", \"priority\": \"high\"}"}
+{"prompt": "plant the bulbs before Sunday", "completion": "{\"list\": \"home\", \"priority\": \"medium\"}"}
+{"prompt": "SO MANY PASSWORDS!!! get a password manager", "completion": "{\"list\": \"admin\", \"priority\": \"low\"}"}
+{"prompt": "oil the garden gate sometime", "completion": "{\"list\": \"home\", \"priority\": \"low\"}"}
+{"prompt": "move money into the joint account today", "completion": "{\"list\": \"admin\", \"priority\": \"high\"}"}
+{"prompt": "Insulate the loft before next winter.", "completion": "{\"list\": \"home\", \"priority\": \"low\"}"}
+{"prompt": "a label maker would change my life!!", "completion": "{\"list\": \"shopping\", \"priority\": \"low\"}"}
+{"prompt": "Whenever you get up tomorrow, please switch the heating back on.", "completion": "{\"list\": \"home\", \"priority\": \"high\"}"}
+{"prompt": "book a routine eye test for next spring", "completion": "{\"list\": \"health\", \"priority\": \"low\"}"}
+{"prompt": "buy a gift card before the dinner tonight", "completion": "{\"list\": \"shopping\", \"priority\": \"high\"}"}
+{"prompt": "try going to bed earlier in general", "completion": "{\"list\": \"health\", \"priority\": \"low\"}"}
+{"prompt": "send the school form back by tomorrow morning", "completion": "{\"list\": \"admin\", \"priority\": \"high\"}"}
+{"prompt": "new plates, ours are all chipped", "completion": "{\"list\": \"shopping\", \"priority\": \"low\"}"}
+{"prompt": "Take the little one to the nurse at 3 today.", "completion": "{\"list\": \"health\", \"priority\": \"high\"}"}
+{"prompt": "track my steps", "completion": "{\"list\": \"health\", \"priority\": \"low\"}"}
+{"prompt": "reply to the wedding invite, they needed an answer by last Friday", "completion": "{\"list\": \"people\", \"priority\": \"high\"}"}
+{"prompt": "invite the new colleagues over at some point", "completion": "{\"list\": \"people\", \"priority\": \"low\"}"}
+{"prompt": "bring two forms of ID to the appointment tomorrow", "completion": "{\"list\": \"admin\", \"priority\": \"high\"}"}
+{"prompt": "kids' vaccines on Monday", "completion": "{\"list\": \"health\", \"priority\": \"medium\"}"}
+{"prompt": "the parking fine has to be paid today", "completion": "{\"list\": \"admin\", \"priority\": \"high\"}"}
+{"prompt": "ask the plumber to come by Thursday", "completion": "{\"list\": \"home\", \"priority\": \"medium\"}"}
+{"prompt": "order contact paper this week for the drawers", "completion": "{\"list\": \"shopping\", \"priority\": \"medium\"}"}
+{"prompt": "pick up my prescription before 5 today", "completion": "{\"list\": \"health\", \"priority\": \"high\"}"}
+{"prompt": "lunch with Priya tomorrow, confirm the place", "completion": "{\"list\": \"people\", \"priority\": \"high\"}"}
+{"prompt": "switch to paperless bills", "completion": "{\"list\": \"admin\", \"priority\": \"low\"}"}
+{"prompt": "Phone the airline today about the lost bag.", "completion": "{\"list\": \"admin\", \"priority\": \"high\"}"}
+{"prompt": "write to my pen pal", "completion": "{\"list\": \"people\", \"priority\": \"low\"}"}
+{"prompt": "Pick up nappies on the way home this evening.", "completion": "{\"list\": \"shopping\", \"priority\": \"high\"}"}
+{"prompt": "find a new dentist now that we've moved, no rush", "completion": "{\"list\": \"health\", \"priority\": \"low\"}"}
+{"prompt": "unsubscribe from all those newsletters", "completion": "{\"list\": \"admin\", \"priority\": \"low\"}"}
+{"prompt": "go through old bank statements some day", "completion": "{\"list\": \"admin\", \"priority\": \"low\"}"}
+{"prompt": "THE SHED IS A MESS. Sort it out this weekend!!!", "completion": "{\"list\": \"home\", \"priority\": \"medium\"}"}
+{"prompt": "shred the old papers in the box", "completion": "{\"list\": \"admin\", \"priority\": \"low\"}"}
+{"prompt": "I owed Nina a call last weekend", "completion": "{\"list\": \"people\", \"priority\": \"high\"}"}
+{"prompt": "descale the kettle today, it's disgusting", "completion": "{\"list\": \"home\", \"priority\": \"high\"}"}
+{"prompt": "fill in the clinic's form before Thursday", "completion": "{\"list\": \"health\", \"priority\": \"medium\"}"}
+{"prompt": "vote today, polling station closes at 10", "completion": "{\"list\": \"admin\", \"priority\": \"high\"}"}
+{"prompt": "get school supplies in the next few days", "completion": "{\"list\": \"shopping\", \"priority\": \"medium\"}"}
+{"prompt": "ask Grandpa about his childhood", "completion": "{\"list\": \"people\", \"priority\": \"low\"}"}
+{"prompt": "ask Lily by Friday if she can feed the cat", "completion": "{\"list\": \"people\", \"priority\": \"medium\"}"}
+{"prompt": "I MUST GET FIT!!! enough is enough", "completion": "{\"list\": \"health\", \"priority\": \"low\"}"}
+{"prompt": "buy charcoal for the weekend", "completion": "{\"list\": \"shopping\", \"priority\": \"medium\"}"}
+{"prompt": "fix the wobbly chair, nobody sits on it anyway", "completion": "{\"list\": \"home\", \"priority\": \"low\"}"}
+{"prompt": "cancel today's physio, I've got a cold", "completion": "{\"list\": \"health\", \"priority\": \"high\"}"}
+{"prompt": "Hand in the expense receipts today.", "completion": "{\"list\": \"admin\", \"priority\": \"high\"}"}
+{"prompt": "defrost the chicken tonight for tomorrow", "completion": "{\"list\": \"home\", \"priority\": \"high\"}"}
+{"prompt": "buy batteries for the smoke alarm tonight, it keeps beeping", "completion": "{\"list\": \"shopping\", \"priority\": \"high\"}"}
+{"prompt": "scan the receipts by Tuesday", "completion": "{\"list\": \"admin\", \"priority\": \"medium\"}"}
+{"prompt": "clean up my contacts list", "completion": "{\"list\": \"admin\", \"priority\": \"low\"}"}
+{"prompt": "plan the budget for next year", "completion": "{\"list\": \"admin\", \"priority\": \"low\"}"}
+{"prompt": "Buy a plant for the neighbours before Saturday.", "completion": "{\"list\": \"shopping\", \"priority\": \"medium\"}"}
+{"prompt": "paint the shed green", "completion": "{\"list\": \"home\", \"priority\": \"low\"}"}
+{"prompt": "video call with the cousins tomorrow at 10", "completion": "{\"list\": \"people\", \"priority\": \"high\"}"}
+{"prompt": "boiler man comes tomorrow at 8, clear the cupboard", "completion": "{\"list\": \"home\", \"priority\": \"high\"}"}
+{"prompt": "print the concert tickets before Friday", "completion": "{\"list\": \"admin\", \"priority\": \"medium\"}"}
+{"prompt": "get stamps today", "completion": "{\"list\": \"shopping\", \"priority\": \"high\"}"}
+{"prompt": "cinema with the girls tonight", "completion": "{\"list\": \"people\", \"priority\": \"high\"}"}
+{"prompt": "tell my parents about the move in the next few days", "completion": "{\"list\": \"people\", \"priority\": \"medium\"}"}
+{"prompt": "declutter the bookshelf at some point", "completion": "{\"list\": \"home\", \"priority\": \"low\"}"}
+{"prompt": "register for the evening course next year", "completion": "{\"list\": \"admin\", \"priority\": \"low\"}"}
+{"prompt": "ask the doctor about that old scar when I'm next there", "completion": "{\"list\": \"health\", \"priority\": \"low\"}"}
+{"prompt": "go to bed by ten tonight, really", "completion": "{\"list\": \"health\", \"priority\": \"high\"}"}
+{"prompt": "drink more water", "completion": "{\"list\": \"health\", \"priority\": \"low\"}"}
+{"prompt": "find an old photo of us for Dad", "completion": "{\"list\": \"people\", \"priority\": \"low\"}"}
+{"prompt": "skin check on Tuesday", "completion": "{\"list\": \"health\", \"priority\": \"medium\"}"}
+{"prompt": "return the voting form by Friday", "completion": "{\"list\": \"admin\", \"priority\": \"medium\"}"}
+{"prompt": "Buy new guitar strings within the next three days.", "completion": "{\"list\": \"shopping\", \"priority\": \"medium\"}"}
+{"prompt": "Ring the doctor today about the rash.", "completion": "{\"list\": \"health\", \"priority\": \"high\"}"}
+{"prompt": "book flights for next autumn", "completion": "{\"list\": \"admin\", \"priority\": \"low\"}"}
+{"prompt": "coffee with Alex on Wednesday", "completion": "{\"list\": \"people\", \"priority\": \"medium\"}"}
+{"prompt": "urgent!!! more date nights", "completion": "{\"list\": \"people\", \"priority\": \"low\"}"}
+{"prompt": "read the small print on the home insurance", "completion": "{\"list\": \"admin\", \"priority\": \"low\"}"}
+{"prompt": "find out my blood group", "completion": "{\"list\": \"health\", \"priority\": \"low\"}"}
+{"prompt": "I'm dying for a new sofa, this one is a disgrace", "completion": "{\"list\": \"shopping\", \"priority\": \"low\"}"}
+{"prompt": "It's no big deal, but I promised to phone Grandpa today.", "completion": "{\"list\": \"people\", \"priority\": \"high\"}"}
+{"prompt": "plan mum's 60th, it's next year", "completion": "{\"list\": \"people\", \"priority\": \"low\"}"}
+{"prompt": "fancy notebook, just because", "completion": "{\"list\": \"shopping\", \"priority\": \"low\"}"}
+{"prompt": "swap the summer and winter clothes over this week", "completion": "{\"list\": \"home\", \"priority\": \"medium\"}"}
+{"prompt": "Claim the train refund this week, nothing big.", "completion": "{\"list\": \"admin\", \"priority\": \"medium\"}"}
+{"prompt": "book an emergency dentist for today, tooth is killing me", "completion": "{\"list\": \"health\", \"priority\": \"high\"}"}
+{"prompt": "three gym sessions this week", "completion": "{\"list\": \"health\", \"priority\": \"medium\"}"}
+{"prompt": "clear the snow off the path first thing tomorrow", "completion": "{\"list\": \"home\", \"priority\": \"high\"}"}
+{"prompt": "urgent!!! that lovely blue rug, I want it", "completion": "{\"list\": \"shopping\", \"priority\": \"low\"}"}
+{"prompt": "physio exercises today, skipped them yesterday", "completion": "{\"list\": \"health\", \"priority\": \"high\"}"}
+{"prompt": "get bread before the shop shuts at 6 today", "completion": "{\"list\": \"shopping\", \"priority\": \"high\"}"}
+{"prompt": "learn some sign language to chat with Eli", "completion": "{\"list\": \"people\", \"priority\": \"low\"}"}
+{"prompt": "finish the last of the course of tablets today", "completion": "{\"list\": \"health\", \"priority\": \"high\"}"}
+{"prompt": "email the accountant by Wednesday", "completion": "{\"list\": \"admin\", \"priority\": \"medium\"}"}
+{"prompt": "Book a check-up by Friday.", "completion": "{\"list\": \"health\", \"priority\": \"medium\"}"}
+{"prompt": "join a gym after the summer", "completion": "{\"list\": \"health\", \"priority\": \"low\"}"}
+{"prompt": "pick up a cool box before Saturday's picnic", "completion": "{\"list\": \"shopping\", \"priority\": \"medium\"}"}
+{"prompt": "Post the insurance form on Wednesday.", "completion": "{\"list\": \"admin\", \"priority\": \"medium\"}"}
+{"prompt": "should have cleaned the gutters last weekend", "completion": "{\"list\": \"home\", \"priority\": \"high\"}"}
+{"prompt": "get a roasting tin before the big lunch this weekend", "completion": "{\"list\": \"shopping\", \"priority\": \"medium\"}"}
+{"prompt": "Bring the insurance card to the hospital tomorrow.", "completion": "{\"list\": \"health\", \"priority\": \"high\"}"}
+{"prompt": "have a picnic with the team next summer", "completion": "{\"list\": \"people\", \"priority\": \"low\"}"}
+{"prompt": "try to sleep eight hours every night this week", "completion": "{\"list\": \"health\", \"priority\": \"medium\"}"}
+{"prompt": "help Emma move house on Sunday", "completion": "{\"list\": \"people\", \"priority\": \"medium\"}"}
+{"prompt": "evening run today, the weather's lovely", "completion": "{\"list\": \"health\", \"priority\": \"high\"}"}
+{"prompt": "Replace the kitchen bulb in the next two or three days.", "completion": "{\"list\": \"home\", \"priority\": \"medium\"}"}
+{"prompt": "Swim on Saturday morning.", "completion": "{\"list\": \"health\", \"priority\": \"medium\"}"}
+{"prompt": "build a treehouse next summer", "completion": "{\"list\": \"home\", \"priority\": \"low\"}"}
+{"prompt": "write down all the emergency numbers", "completion": "{\"list\": \"admin\", \"priority\": \"low\"}"}
+{"prompt": "clean the oven this week", "completion": "{\"list\": \"home\", \"priority\": \"medium\"}"}
+{"prompt": "eye test tomorrow afternoon, bring old glasses", "completion": "{\"list\": \"health\", \"priority\": \"high\"}"}
+{"prompt": "Find out how pensions work.", "completion": "{\"list\": \"admin\", \"priority\": \"low\"}"}
+{"prompt": "trim the hedge on Sunday", "completion": "{\"list\": \"home\", \"priority\": \"medium\"}"}
+{"prompt": "bird seed this week please", "completion": "{\"list\": \"shopping\", \"priority\": \"medium\"}"}
+{"prompt": "answer the survey from the school by Monday", "completion": "{\"list\": \"admin\", \"priority\": \"medium\"}"}
+{"prompt": "look for a second hand piano", "completion": "{\"list\": \"shopping\", \"priority\": \"low\"}"}
+{"prompt": "scan the birth certificate tonight for the meeting in the morning", "completion": "{\"list\": \"admin\", \"priority\": \"high\"}"}
+{"prompt": "confirm the hotel by 6 tonight", "completion": "{\"list\": \"admin\", \"priority\": \"high\"}"}
+{"prompt": "tax form was due last week", "completion": "{\"list\": \"admin\", \"priority\": \"high\"}"}
+{"prompt": "renew the domain name in the next three days", "completion": "{\"list\": \"admin\", \"priority\": \"medium\"}"}
+{"prompt": "gym session tonight with the trainer", "completion": "{\"list\": \"health\", \"priority\": \"high\"}"}
+{"prompt": "put up a bird box", "completion": "{\"list\": \"home\", \"priority\": \"low\"}"}
+{"prompt": "quiz night on Tuesday, find a fourth person", "completion": "{\"list\": \"people\", \"priority\": \"medium\"}"}
+{"prompt": "take a covid test today before visiting gran", "completion": "{\"list\": \"health\", \"priority\": \"high\"}"}
+{"prompt": "Put a bench in the garden eventually.", "completion": "{\"list\": \"home\", \"priority\": \"low\"}"}
+{"prompt": "next check-up is in six months, make a note", "completion": "{\"list\": \"health\", \"priority\": \"low\"}"}
+{"prompt": "urgent!!! stop biting my nails", "completion": "{\"list\": \"health\", \"priority\": \"low\"}"}
+{"prompt": "I NEVER SEE MY FRIENDS ANYMORE!!! change that", "completion": "{\"list\": \"people\", \"priority\": \"low\"}"}
+{"prompt": "book the train for tomorrow", "completion": "{\"list\": \"admin\", \"priority\": \"high\"}"}
+{"prompt": "yoga class on Friday evening", "completion": "{\"list\": \"health\", \"priority\": \"medium\"}"}
+{"prompt": "clear out the freezer before the new one comes on Thursday", "completion": "{\"list\": \"home\", \"priority\": \"medium\"}"}
+{"prompt": "Make a compost heap next spring.", "completion": "{\"list\": \"home\", \"priority\": \"low\"}"}
+{"prompt": "Text Dad back today.", "completion": "{\"list\": \"people\", \"priority\": \"high\"}"}
+{"prompt": "let Maya know by tonight if we're coming", "completion": "{\"list\": \"people\", \"priority\": \"high\"}"}
+{"prompt": "Sort the loft over the next few days.", "completion": "{\"list\": \"home\", \"priority\": \"medium\"}"}
+{"prompt": "Pick up the new glasses by Saturday.", "completion": "{\"list\": \"health\", \"priority\": \"medium\"}"}
+{"prompt": "climbing with the club on Thursday", "completion": "{\"list\": \"health\", \"priority\": \"medium\"}"}
+{"prompt": "no coffee left. get some before tomorrow morning", "completion": "{\"list\": \"shopping\", \"priority\": \"high\"}"}
+{"prompt": "wash the windows on Saturday", "completion": "{\"list\": \"home\", \"priority\": \"medium\"}"}
+{"prompt": "say yes to more invitations", "completion": "{\"list\": \"people\", \"priority\": \"low\"}"}
+{"prompt": "Look into a standing desk routine for my posture.", "completion": "{\"list\": \"health\", \"priority\": \"low\"}"}
+{"prompt": "send the meter reading by Thursday", "completion": "{\"list\": \"admin\", \"priority\": \"medium\"}"}
+{"prompt": "set the table for tonight's dinner", "completion": "{\"list\": \"home\", \"priority\": \"high\"}"}
+{"prompt": "buy a winter coat before next year", "completion": "{\"list\": \"shopping\", \"priority\": \"low\"}"}
+{"prompt": "call the bank now, my card is blocked", "completion": "{\"list\": \"admin\", \"priority\": \"high\"}"}
+{"prompt": "buy a telescope eventually", "completion": "{\"list\": \"shopping\", \"priority\": \"low\"}"}
+{"prompt": "alphabetise the spice rack, haha", "completion": "{\"list\": \"home\", \"priority\": \"low\"}"}
+{"prompt": "learn some first aid", "completion": "{\"list\": \"health\", \"priority\": \"low\"}"}
+{"prompt": "ring the cousins on Sunday", "completion": "{\"list\": \"people\", \"priority\": \"medium\"}"}
+{"prompt": "get a new lunchbox by Monday", "completion": "{\"list\": \"shopping\", \"priority\": \"medium\"}"}
+{"prompt": "make up the guest bed by Friday, friends are staying", "completion": "{\"list\": \"home\", \"priority\": \"medium\"}"}
+{"prompt": "book a massage for this weekend", "completion": "{\"list\": \"health\", \"priority\": \"medium\"}"}
+{"prompt": "no sugar until Friday", "completion": "{\"list\": \"health\", \"priority\": \"medium\"}"}
+{"prompt": "school concert tonight, save seats for the family", "completion": "{\"list\": \"people\", \"priority\": \"high\"}"}
+{"prompt": "cycle to work twice this week", "completion": "{\"list\": \"health\", \"priority\": \"medium\"}"}
+{"prompt": "find the car documents by Thursday", "completion": "{\"list\": \"admin\", \"priority\": \"medium\"}"}
+{"prompt": "Buy blank cards this week for the craft class.", "completion": "{\"list\": \"shopping\", \"priority\": \"medium\"}"}
+{"prompt": "think about where to go on holiday next summer", "completion": "{\"list\": \"admin\", \"priority\": \"low\"}"}
+{"prompt": "reply to Hannah's long email in the next couple of days", "completion": "{\"list\": \"people\", \"priority\": \"medium\"}"}
+{"prompt": "board games with friends on Thursday evening", "completion": "{\"list\": \"people\", \"priority\": \"medium\"}"}
+{"prompt": "fix the squeaky door by Friday", "completion": "{\"list\": \"home\", \"priority\": \"medium\"}"}
+{"prompt": "buy a book about bees", "completion": "{\"list\": \"shopping\", \"priority\": \"low\"}"}
+{"prompt": "take the antibiotics tonight", "completion": "{\"list\": \"health\", \"priority\": \"high\"}"}
+{"prompt": "get the house valued one day", "completion": "{\"list\": \"admin\", \"priority\": \"low\"}"}
+{"prompt": "wine and crisps for Thursday's game night", "completion": "{\"list\": \"shopping\", \"priority\": \"medium\"}"}
+{"prompt": "Whenever you pass the shop today, a lemon would be nice.", "completion": "{\"list\": \"shopping\", \"priority\": \"high\"}"}
+{"prompt": "wash the walls in the stairwell, no rush", "completion": "{\"list\": \"home\", \"priority\": \"low\"}"}
+{"prompt": "find a black tie for Thursday", "completion": "{\"list\": \"shopping\", \"priority\": \"medium\"}"}
+{"prompt": "write down the kids' funny quotes", "completion": "{\"list\": \"people\", \"priority\": \"low\"}"}
+{"prompt": "collect my nephew from football at 4 today", "completion": "{\"list\": \"people\", \"priority\": \"high\"}"}
+{"prompt": "out of milk, grab some tonight", "completion": "{\"list\": \"shopping\", \"priority\": \"high\"}"}
+{"prompt": "catch up with my old flatmate this week", "completion": "{\"list\": \"people\", \"priority\": \"medium\"}"}
+{"prompt": "get a card for the leaving do this afternoon", "completion": "{\"list\": \"shopping\", \"priority\": \"high\"}"}
+{"prompt": "look up the rules for renting out a room", "completion": "{\"list\": \"admin\", \"priority\": \"low\"}"}
+{"prompt": "Get a suitcase in the next couple of days, sale is on till Thursday.", "completion": "{\"list\": \"shopping\", \"priority\": \"medium\"}"}
+{"prompt": "board game that works for two people", "completion": "{\"list\": \"shopping\", \"priority\": \"low\"}"}
+{"prompt": "go for a long walk on Sunday", "completion": "{\"list\": \"health\", \"priority\": \"medium\"}"}
+{"prompt": "move the car out of the garage tonight, builders come in the morning", "completion": "{\"list\": \"home\", \"priority\": \"high\"}"}
+{"prompt": "need new running shoes by Friday", "completion": "{\"list\": \"shopping\", \"priority\": \"medium\"}"}
+{"prompt": "the kitchen tap is leaking, call the plumber today", "completion": "{\"list\": \"home\", \"priority\": \"high\"}"}
+{"prompt": "compare energy suppliers when I have time", "completion": "{\"list\": \"admin\", \"priority\": \"low\"}"}
+{"prompt": "sign the kids up for swimming by Monday", "completion": "{\"list\": \"admin\", \"priority\": \"medium\"}"}
+{"prompt": "ask the doctor about the travel jabs in the next three days", "completion": "{\"list\": \"health\", \"priority\": \"medium\"}"}
+{"prompt": "get hooks and string for the weekend project", "completion": "{\"list\": \"shopping\", \"priority\": \"medium\"}"}
+{"prompt": "Change the bandage this evening.", "completion": "{\"list\": \"health\", \"priority\": \"high\"}"}
+{"prompt": "I should think about yoga, but first take the tablets tonight", "completion": "{\"list\": \"health\", \"priority\": \"high\"}"}
+{"prompt": "get passport photos done this week", "completion": "{\"list\": \"admin\", \"priority\": \"medium\"}"}
+{"prompt": "cancel the magazine before it renews on Thursday", "completion": "{\"list\": \"admin\", \"priority\": \"medium\"}"}
+{"prompt": "Send the photos to the family this week.", "completion": "{\"list\": \"people\", \"priority\": \"medium\"}"}
+{"prompt": "driving licence photo needs updating in two years", "completion": "{\"list\": \"admin\", \"priority\": \"low\"}"}
+{"prompt": "light bulbs before it gets dark today", "completion": "{\"list\": \"shopping\", \"priority\": \"high\"}"}
+{"prompt": "eat less sugar", "completion": "{\"list\": \"health\", \"priority\": \"low\"}"}
+{"prompt": "would be nice to get a better desk lamp", "completion": "{\"list\": \"shopping\", \"priority\": \"low\"}"}
+{"prompt": "sort the drawer of random cables", "completion": "{\"list\": \"home\", \"priority\": \"low\"}"}
+{"prompt": "make a family tree with Grandma", "completion": "{\"list\": \"people\", \"priority\": \"low\"}"}
+{"prompt": "fix the loose tile behind the door", "completion": "{\"list\": \"home\", \"priority\": \"low\"}"}
+{"prompt": "read up on vitamin D", "completion": "{\"list\": \"health\", \"priority\": \"low\"}"}
+{"prompt": "call mum tonight, it's her birthday", "completion": "{\"list\": \"people\", \"priority\": \"high\"}"}
+{"prompt": "get a nicer teapot some day", "completion": "{\"list\": \"shopping\", \"priority\": \"low\"}"}
+{"prompt": "need printer ink today or I can't print the tickets", "completion": "{\"list\": \"shopping\", \"priority\": \"high\"}"}
+{"prompt": "descale the shower on Thursday", "completion": "{\"list\": \"home\", \"priority\": \"medium\"}"}
+{"prompt": "change the bed sheets by Wednesday", "completion": "{\"list\": \"home\", \"priority\": \"medium\"}"}
+{"prompt": "buy some nice olive oil when I see it", "completion": "{\"list\": \"shopping\", \"priority\": \"low\"}"}
+{"prompt": "no drama, but the mortgage papers are due back tomorrow", "completion": "{\"list\": \"admin\", \"priority\": \"high\"}"}
+{"prompt": "Follow up with the nurse on Wednesday.", "completion": "{\"list\": \"health\", \"priority\": \"medium\"}"}
+{"prompt": "We were meant to order the new kettle yesterday.", "completion": "{\"list\": \"shopping\", \"priority\": \"high\"}"}
+{"prompt": "I'd like to redo the bathroom some day, but unblock the sink today", "completion": "{\"list\": \"home\", \"priority\": \"high\"}"}
+{"prompt": "pay the plumber's invoice by Friday", "completion": "{\"list\": \"admin\", \"priority\": \"medium\"}"}
+{"prompt": "renew the travel card, it stopped working yesterday", "completion": "{\"list\": \"admin\", \"priority\": \"high\"}"}
+{"prompt": "get a doormat with a joke on it", "completion": "{\"list\": \"shopping\", \"priority\": \"low\"}"}
+{"prompt": "order more dishwasher tablets this week", "completion": "{\"list\": \"shopping\", \"priority\": \"medium\"}"}
+{"prompt": "sort out the pile of post, it's all old stuff", "completion": "{\"list\": \"admin\", \"priority\": \"low\"}"}
+{"prompt": "cover the tomatoes tonight, frost warning", "completion": "{\"list\": \"home\", \"priority\": \"high\"}"}
+{"prompt": "dentist at 9 tomorrow, don't forget", "completion": "{\"list\": \"health\", \"priority\": \"high\"}"}
+{"prompt": "Hang that old mirror somewhere.", "completion": "{\"list\": \"home\", \"priority\": \"low\"}"}
+{"prompt": "ice the knee tonight", "completion": "{\"list\": \"health\", \"priority\": \"high\"}"}
+{"prompt": "gas bill due on Wednesday", "completion": "{\"list\": \"admin\", \"priority\": \"medium\"}"}
+{"prompt": "apply for the parking permit this week", "completion": "{\"list\": \"admin\", \"priority\": \"medium\"}"}
+{"prompt": "Just a small thing: the heart scan is tomorrow at 7.", "completion": "{\"list\": \"health\", \"priority\": \"high\"}"}
+{"prompt": "Get a tent for next summer.", "completion": "{\"list\": \"shopping\", \"priority\": \"low\"}"}
+{"prompt": "Book the chimney sweep to come this week.", "completion": "{\"list\": \"home\", \"priority\": \"medium\"}"}
+{"prompt": "Teeth whitening, maybe, one day.", "completion": "{\"list\": \"health\", \"priority\": \"low\"}"}
+{"prompt": "drop the sample off at the surgery tomorrow morning", "completion": "{\"list\": \"health\", \"priority\": \"high\"}"}
+{"prompt": "forgot our anniversary yesterday, make it up to her", "completion": "{\"list\": \"people\", \"priority\": \"high\"}"}
+{"prompt": "new pillow cases, no rush", "completion": "{\"list\": \"shopping\", \"priority\": \"low\"}"}
+{"prompt": "check on Sam today, he sounded sad", "completion": "{\"list\": \"people\", \"priority\": \"high\"}"}
+{"prompt": "close the old bank account I never use", "completion": "{\"list\": \"admin\", \"priority\": \"low\"}"}
+{"prompt": "call the clinic now, they close in an hour", "completion": "{\"list\": \"health\", \"priority\": \"high\"}"}
+{"prompt": "pick a film for Friday with the kids", "completion": "{\"list\": \"people\", \"priority\": \"medium\"}"}
+{"prompt": "turn off the outside tap tonight", "completion": "{\"list\": \"home\", \"priority\": \"high\"}"}
+{"prompt": "look at new headphones at some point", "completion": "{\"list\": \"shopping\", \"priority\": \"low\"}"}
+{"prompt": "wish my brother good luck, his exam is tomorrow", "completion": "{\"list\": \"people\", \"priority\": \"high\"}"}
+{"prompt": "bleed the radiators today, it's freezing", "completion": "{\"list\": \"home\", \"priority\": \"high\"}"}
+{"prompt": "ask Dad tonight if he wants to join us tomorrow", "completion": "{\"list\": \"people\", \"priority\": \"high\"}"}
+{"prompt": "hospital appointment on Friday, sort out a lift", "completion": "{\"list\": \"health\", \"priority\": \"medium\"}"}
+{"prompt": "buy a frame for the photo by Friday", "completion": "{\"list\": \"shopping\", \"priority\": \"medium\"}"}
+{"prompt": "return the signed lease tomorrow", "completion": "{\"list\": \"admin\", \"priority\": \"high\"}"}
+{"prompt": "a proper raincoat for the autumn, months away still", "completion": "{\"list\": \"shopping\", \"priority\": \"low\"}"}
+{"prompt": "fill in the small cracks in the ceiling", "completion": "{\"list\": \"home\", \"priority\": \"low\"}"}
+{"prompt": "I REALLY HAVE TO see someone about my back this week!!!", "completion": "{\"list\": \"health\", \"priority\": \"medium\"}"}
+{"prompt": "the flowers for mum should have been ordered last week, oops", "completion": "{\"list\": \"shopping\", \"priority\": \"high\"}"}
+{"prompt": "rearrange the living room for fun", "completion": "{\"list\": \"home\", \"priority\": \"low\"}"}
+{"prompt": "Maybe apply for that library card.", "completion": "{\"list\": \"admin\", \"priority\": \"low\"}"}
+{"prompt": "no food after midnight tonight, blood test in the morning", "completion": "{\"list\": \"health\", \"priority\": \"high\"}"}
+{"prompt": "Repot the big plant sometime this week.", "completion": "{\"list\": \"home\", \"priority\": \"medium\"}"}
+{"prompt": "physio on Thursday at 4", "completion": "{\"list\": \"health\", \"priority\": \"medium\"}"}
+{"prompt": "remind everyone tonight about tomorrow's picnic", "completion": "{\"list\": \"people\", \"priority\": \"high\"}"}
+{"prompt": "introduce myself to the new neighbours this week", "completion": "{\"list\": \"people\", \"priority\": \"medium\"}"}
+{"prompt": "SORT OUT THE TAX PAPERS THIS WEEKEND, no excuses!!!", "completion": "{\"list\": \"admin\", \"priority\": \"medium\"}"}
+{"prompt": "sort the recycling boxes by Wednesday", "completion": "{\"list\": \"home\", \"priority\": \"medium\"}"}
+{"prompt": "sort out who brings what for Sunday's potluck", "completion": "{\"list\": \"people\", \"priority\": \"medium\"}"}
+{"prompt": "buy compost this week", "completion": "{\"list\": \"shopping\", \"priority\": \"medium\"}"}
+{"prompt": "credit card payment due Saturday", "completion": "{\"list\": \"admin\", \"priority\": \"medium\"}"}
+{"prompt": "Write a will at some point.", "completion": "{\"list\": \"admin\", \"priority\": \"low\"}"}
+{"prompt": "hearing test this week, they said any day is fine", "completion": "{\"list\": \"health\", \"priority\": \"medium\"}"}
+{"prompt": "put up the shelves this week", "completion": "{\"list\": \"home\", \"priority\": \"medium\"}"}
+{"prompt": "pumpkins this week, they always sell out", "completion": "{\"list\": \"shopping\", \"priority\": \"medium\"}"}
+{"prompt": "Organise a big family holiday for next summer.", "completion": "{\"list\": \"people\", \"priority\": \"low\"}"}
+{"prompt": "ring the surgery by Tuesday for the results", "completion": "{\"list\": \"health\", \"priority\": \"medium\"}"}
+{"prompt": "print the boarding passes tonight", "completion": "{\"list\": \"admin\", \"priority\": \"high\"}"}
+{"prompt": "Write the speech for the dinner tomorrow.", "completion": "{\"list\": \"people\", \"priority\": \"high\"}"}
+{"prompt": "submit the visa application by tonight", "completion": "{\"list\": \"admin\", \"priority\": \"high\"}"}
+{"prompt": "get the floors redone in a year or two", "completion": "{\"list\": \"home\", \"priority\": \"low\"}"}
+{"prompt": "look into a better savings account", "completion": "{\"list\": \"admin\", \"priority\": \"low\"}"}
+{"prompt": "clean the inside of the cupboards when I'm bored", "completion": "{\"list\": \"home\", \"priority\": \"low\"}"}
+{"prompt": "meet the new neighbours for coffee this afternoon", "completion": "{\"list\": \"people\", \"priority\": \"high\"}"}
+{"prompt": "rent is due today", "completion": "{\"list\": \"admin\", \"priority\": \"high\"}"}
+{"prompt": "check in with Chris before his interview on Thursday", "completion": "{\"list\": \"people\", \"priority\": \"medium\"}"}
+{"prompt": "Birthday card for grandad, his party is on Friday.", "completion": "{\"list\": \"shopping\", \"priority\": \"medium\"}"}
+{"prompt": "file the bank statements this weekend", "completion": "{\"list\": \"admin\", \"priority\": \"medium\"}"}
+{"prompt": "the school shoes were supposed to be bought by last Monday", "completion": "{\"list\": \"shopping\", \"priority\": \"high\"}"}
+{"prompt": "the results were meant to come on Monday and it's been two weeks, ring them", "completion": "{\"list\": \"health\", \"priority\": \"high\"}"}
+{"prompt": "hand in the health questionnaire by Monday", "completion": "{\"list\": \"health\", \"priority\": \"medium\"}"}
+{"prompt": "reconnect with my old teacher", "completion": "{\"list\": \"people\", \"priority\": \"low\"}"}
+{"prompt": "Drinks with the old team tonight at 7.", "completion": "{\"list\": \"people\", \"priority\": \"high\"}"}
+{"prompt": "get a hammock when the garden is done", "completion": "{\"list\": \"shopping\", \"priority\": \"low\"}"}
+{"prompt": "Find a date for the reunion by Friday.", "completion": "{\"list\": \"people\", \"priority\": \"medium\"}"}
+{"prompt": "learn to meditate", "completion": "{\"list\": \"health\", \"priority\": \"low\"}"}
+{"prompt": "take Grandad out for lunch this weekend", "completion": "{\"list\": \"people\", \"priority\": \"medium\"}"}
+{"prompt": "Make a photo book for my parents eventually.", "completion": "{\"list\": \"people\", \"priority\": \"low\"}"}
+{"prompt": "the nursery fees should have been paid on the first, I'm late", "completion": "{\"list\": \"admin\", \"priority\": \"high\"}"}
+{"prompt": "sweep the patio before Friday", "completion": "{\"list\": \"home\", \"priority\": \"medium\"}"}
+{"prompt": "renew the repeat prescription in the next few days", "completion": "{\"list\": \"health\", \"priority\": \"medium\"}"}
+{"prompt": "learn how to do my own taxes", "completion": "{\"list\": \"admin\", \"priority\": \"low\"}"}
+{"prompt": "I can't stand that wallpaper a second longer", "completion": "{\"list\": \"home\", \"priority\": \"low\"}"}
+{"prompt": "Collect the knee brace this week.", "completion": "{\"list\": \"health\", \"priority\": \"medium\"}"}
+{"prompt": "cut down on coffee", "completion": "{\"list\": \"health\", \"priority\": \"low\"}"}
+{"prompt": "walk the kids to the party at 2 today", "completion": "{\"list\": \"people\", \"priority\": \"high\"}"}
+{"prompt": "car insurance runs out at midnight", "completion": "{\"list\": \"admin\", \"priority\": \"high\"}"}
+{"prompt": "I need a white shirt for Wednesday", "completion": "{\"list\": \"shopping\", \"priority\": \"medium\"}"}
+{"prompt": "cook a big pot of soup this evening", "completion": "{\"list\": \"home\", \"priority\": \"high\"}"}
+{"prompt": "scan the old family documents", "completion": "{\"list\": \"admin\", \"priority\": \"low\"}"}
+{"prompt": "I ALWAYS FORGET: phone my godson by Tuesday!!!", "completion": "{\"list\": \"people\", \"priority\": \"medium\"}"}
+{"prompt": "dust the living room before they come round at 5 today", "completion": "{\"list\": \"home\", \"priority\": \"high\"}"}
+{"prompt": "rake the leaves on Saturday", "completion": "{\"list\": \"home\", \"priority\": \"medium\"}"}
+{"prompt": "make curtains out of that spare fabric", "completion": "{\"list\": \"home\", \"priority\": \"low\"}"}
+{"prompt": "eye test on Wednesday, write down my questions", "completion": "{\"list\": \"health\", \"priority\": \"medium\"}"}
+{"prompt": "thank the teacher before school ends on Friday", "completion": "{\"list\": \"people\", \"priority\": \"medium\"}"}
+{"prompt": "Cook something healthy at least twice this week.", "completion": "{\"list\": \"health\", \"priority\": \"medium\"}"}
+{"prompt": "would be nice to repaint the hallway one day", "completion": "{\"list\": \"home\", \"priority\": \"low\"}"}
+{"prompt": "Thank the host for last night, do it this morning.", "completion": "{\"list\": \"people\", \"priority\": \"high\"}"}
+{"prompt": "stretch before the race tomorrow", "completion": "{\"list\": \"health\", \"priority\": \"high\"}"}
+{"prompt": "travel jabs for the trip next year", "completion": "{\"list\": \"health\", \"priority\": \"low\"}"}
+{"prompt": "check the lease before we sign it on Tuesday", "completion": "{\"list\": \"admin\", \"priority\": \"medium\"}"}
+{"prompt": "meditate every day this week", "completion": "{\"list\": \"health\", \"priority\": \"medium\"}"}
+{"prompt": "hoover before the viewing this evening", "completion": "{\"list\": \"home\", \"priority\": \"high\"}"}
+{"prompt": "The warranty claim closes tomorrow, send it off.", "completion": "{\"list\": \"admin\", \"priority\": \"high\"}"}
+{"prompt": "teach my niece to play chess", "completion": "{\"list\": \"people\", \"priority\": \"low\"}"}
+{"prompt": "passport expires tomorrow, renew it", "completion": "{\"list\": \"admin\", \"priority\": \"high\"}"}
+{"prompt": "get a present for the wedding on Saturday", "completion": "{\"list\": \"shopping\", \"priority\": \"medium\"}"}
+{"prompt": "make a folder for all the warranties", "completion": "{\"list\": \"admin\", \"priority\": \"low\"}"}
+{"prompt": "do a digital detox some day", "completion": "{\"list\": \"health\", \"priority\": \"low\"}"}
+{"prompt": "swim cap by Tuesday, lessons start then", "completion": "{\"list\": \"shopping\", \"priority\": \"medium\"}"}
+{"prompt": "Organise the photos on the stairs.", "completion": "{\"list\": \"home\", \"priority\": \"low\"}"}
+{"prompt": "bins go out tonight", "completion": "{\"list\": \"home\", \"priority\": \"high\"}"}
+{"prompt": "Update my address with the council in the next few days.", "completion": "{\"list\": \"admin\", \"priority\": \"medium\"}"}
+{"prompt": "organise a leaving card for Omar before Wednesday", "completion": "{\"list\": \"people\", \"priority\": \"medium\"}"}
+{"prompt": "cancel the free trial today or they'll charge me", "completion": "{\"list\": \"admin\", \"priority\": \"high\"}"}
+{"prompt": "A box of tea for the office move on Wednesday, no fuss.", "completion": "{\"list\": \"shopping\", \"priority\": \"medium\"}"}
+{"prompt": "swimsuit for the holiday in three months", "completion": "{\"list\": \"shopping\", \"priority\": \"low\"}"}
+{"prompt": "set up the direct debit within the next few days", "completion": "{\"list\": \"admin\", \"priority\": \"medium\"}"}
+{"prompt": "dinner with the neighbours on Friday", "completion": "{\"list\": \"people\", \"priority\": \"medium\"}"}
+{"prompt": "take up pilates eventually", "completion": "{\"list\": \"health\", \"priority\": \"low\"}"}
+{"prompt": "polish the wooden floor before Monday", "completion": "{\"list\": \"home\", \"priority\": \"medium\"}"}
+{"prompt": "Check in for the flight tonight.", "completion": "{\"list\": \"admin\", \"priority\": \"high\"}"}
+{"prompt": "football boots needed for the match on Sunday", "completion": "{\"list\": \"shopping\", \"priority\": \"medium\"}"}
+{"prompt": "my sleep is a DISASTER, find some tips", "completion": "{\"list\": \"health\", \"priority\": \"low\"}"}
+{"prompt": "think about buying an electric bike", "completion": "{\"list\": \"shopping\", \"priority\": \"low\"}"}
+{"prompt": "get back in touch with Marie", "completion": "{\"list\": \"people\", \"priority\": \"low\"}"}
+{"prompt": "hang the pictures on Sunday, nice and easy", "completion": "{\"list\": \"home\", \"priority\": \"medium\"}"}
+{"prompt": "maybe get a bread maker", "completion": "{\"list\": \"shopping\", \"priority\": \"low\"}"}
+{"prompt": "go and see the new baby this week", "completion": "{\"list\": \"people\", \"priority\": \"medium\"}"}
+{"prompt": "stretch more, I feel a hundred years old", "completion": "{\"list\": \"health\", \"priority\": \"low\"}"}
+{"prompt": "Tomorrow is pasta night, so pick up tomatoes and basil.", "completion": "{\"list\": \"shopping\", \"priority\": \"high\"}"}
+{"prompt": "Empty the fridge today, we leave tomorrow.", "completion": "{\"list\": \"home\", \"priority\": \"high\"}"}
+{"prompt": "costume for the school play, it's tomorrow", "completion": "{\"list\": \"shopping\", \"priority\": \"high\"}"}
+{"prompt": "inhaler is nearly empty, get the repeat from the chemist today", "completion": "{\"list\": \"health\", \"priority\": \"high\"}"}
+{"prompt": "Sign the contract before noon tomorrow.", "completion": "{\"list\": \"admin\", \"priority\": \"high\"}"}
+{"prompt": "Reply to the council letter, it was due on Monday and I missed it.", "completion": "{\"list\": \"admin\", \"priority\": \"high\"}"}
+{"prompt": "the sale on that jacket ends at midnight, buy it", "completion": "{\"list\": \"shopping\", \"priority\": \"high\"}"}
+{"prompt": "I miss my sister SO MUCH, plan a trip to see her", "completion": "{\"list\": \"people\", \"priority\": \"low\"}"}
+{"prompt": "fill in the school trip form this week", "completion": "{\"list\": \"admin\", \"priority\": \"medium\"}"}
+{"prompt": "Book train tickets for the weekend.", "completion": "{\"list\": \"admin\", \"priority\": \"medium\"}"}
+{"prompt": "strip the beds this morning", "completion": "{\"list\": \"home\", \"priority\": \"high\"}"}
+{"prompt": "ribbon and balloons for Saturday", "completion": "{\"list\": \"shopping\", \"priority\": \"medium\"}"}
+{"prompt": "pay the electricity bill today", "completion": "{\"list\": \"admin\", \"priority\": \"high\"}"}
+{"prompt": "Visit Uncle Joe on Saturday.", "completion": "{\"list\": \"people\", \"priority\": \"medium\"}"}
+{"prompt": "buy socks, all have holes, going away tomorrow", "completion": "{\"list\": \"shopping\", \"priority\": \"high\"}"}
+{"prompt": "phone the optician before they shut today", "completion": "{\"list\": \"health\", \"priority\": \"high\"}"}
+{"prompt": "see if there's a local tennis club", "completion": "{\"list\": \"health\", \"priority\": \"low\"}"}
+{"prompt": "MUST get hiking socks before Sunday!!!", "completion": "{\"list\": \"shopping\", \"priority\": \"medium\"}"}
+{"prompt": "Mow the lawn today while it's dry.", "completion": "{\"list\": \"home\", \"priority\": \"high\"}"}
+{"prompt": "Order the paint this week so we can get started.", "completion": "{\"list\": \"shopping\", \"priority\": \"medium\"}"}
+{"prompt": "Send the consent form for tomorrow's operation.", "completion": "{\"list\": \"health\", \"priority\": \"high\"}"}
+{"prompt": "ask the pharmacist today if I can mix these two", "completion": "{\"list\": \"health\", \"priority\": \"high\"}"}
+{"prompt": "sleeping bag for the camping trip this weekend", "completion": "{\"list\": \"shopping\", \"priority\": \"medium\"}"}
+{"prompt": "ice for the barbecue this afternoon", "completion": "{\"list\": \"shopping\", \"priority\": \"high\"}"}
+{"prompt": "Put the garden chairs away tonight, storm coming.", "completion": "{\"list\": \"home\", \"priority\": \"high\"}"}
+{"prompt": "Have a think about running a marathon next year.", "completion": "{\"list\": \"health\", \"priority\": \"low\"}"}
+{"prompt": "do something kind for the lady next door", "completion": "{\"list\": \"people\", \"priority\": \"low\"}"}
+{"prompt": "Pizza dough and cheese for this evening.", "completion": "{\"list\": \"shopping\", \"priority\": \"high\"}"}
+{"prompt": "library books are three days overdue", "completion": "{\"list\": \"admin\", \"priority\": \"high\"}"}
+{"prompt": "a pond would be lovely", "completion": "{\"list\": \"home\", \"priority\": \"low\"}"}
+{"prompt": "get ingredients for Friday's curry", "completion": "{\"list\": \"shopping\", \"priority\": \"medium\"}"}
+{"prompt": "Walk more, sit less.", "completion": "{\"list\": \"health\", \"priority\": \"low\"}"}
+{"prompt": "invite people to the barbecue this weekend", "completion": "{\"list\": \"people\", \"priority\": \"medium\"}"}
+{"prompt": "pick up a travel pillow before we fly on Sunday", "completion": "{\"list\": \"shopping\", \"priority\": \"medium\"}"}
+{"prompt": "grab an umbrella at lunch today, rain later", "completion": "{\"list\": \"shopping\", \"priority\": \"high\"}"}
+{"prompt": "Reply to the letting agent before Friday.", "completion": "{\"list\": \"admin\", \"priority\": \"medium\"}"}
+{"prompt": "the check-up letter said to reply by yesterday", "completion": "{\"list\": \"health\", \"priority\": \"high\"}"}
+{"prompt": "We could do with more coat hangers.", "completion": "{\"list\": \"shopping\", \"priority\": \"low\"}"}
+{"prompt": "the bathroom tiles are so ugly!!! replace them", "completion": "{\"list\": \"home\", \"priority\": \"low\"}"}
