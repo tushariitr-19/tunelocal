@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+/build/
+/dist/
+
+# Virtual environments
+.venv/
+venv/
+
+# Tool caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Models, adapters and training runs (large, and may contain user data)
+/models/
+/adapters/
+/runs/
+*.safetensors
+*.gguf
+*.npz
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# macOS and editors
+.DS_Store
+.idea/
+.vscode/
+
+# Local working notes for Claude Code
+CLAUDE.md
+CLAUDE.local.md
+.claude/
