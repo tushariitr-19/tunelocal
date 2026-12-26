@@ -1,0 +1,39 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "tunelocal"
+dynamic = ["version"]
+description = "Fine-tune a small LLM on your own examples, locally on your Mac, and see if it actually improved."
+requires-python = ">=3.11"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "tushariitr-19" }]
+keywords = ["llm", "fine-tuning", "lora", "mlx", "apple-silicon"]
+dependencies = []
+
+[project.scripts]
+tunelocal = "tunelocal.cli:main"
+
+[project.urls]
+Repository = "https://github.com/tushariitr-19/tunelocal"
+
+[dependency-groups]
+dev = ["mypy", "pytest", "ruff"]
+
+[tool.hatch.version]
+path = "src/tunelocal/__init__.py"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.mypy]
+strict = true
+files = ["src", "tests"]
