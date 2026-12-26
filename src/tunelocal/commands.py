@@ -6,6 +6,7 @@ from dataclasses import replace
 from pathlib import Path
 
 from tunelocal.backend import Model, load_model
+from tunelocal.chat import chat
 from tunelocal.compare import compare_answers
 from tunelocal.config import CONFIG_FILE, Config, load_config
 from tunelocal.data import Example, check_dataset, remove_duplicates
@@ -20,6 +21,7 @@ from tunelocal.report import (
     print_wrong_answers,
 )
 from tunelocal.runs import (
+    TrainingRun,
     create_run_folder,
     find_latest_training_run,
     load_training_run,
@@ -80,7 +82,7 @@ def run_train(args: argparse.Namespace) -> int:
 
 
 def run_compare(args: argparse.Namespace) -> int:
-    run = load_training_run(args.run_folder or find_latest_training_run(args.project))
+    run = _read_training_run(args)
     print(f"Comparing on {len(run.test)} test examples from {run.folder.name}")
 
     # One model at a time, so that only one is in memory.
@@ -96,6 +98,17 @@ def run_compare(args: argparse.Namespace) -> int:
     print_comparison(comparison)
     print(f"\nSaved to {folder}")
     return 0
+
+
+def run_chat(args: argparse.Namespace) -> int:
+    run = _read_training_run(args)
+    print(f"Loading the tuned model from {run.folder.name}")
+    chat(load_model(run.config.model, run.adapter), run.config.instructions)
+    return 0
+
+
+def _read_training_run(args: argparse.Namespace) -> TrainingRun:
+    return load_training_run(args.run_folder or find_latest_training_run(args.project))
 
 
 def _read_config(args: argparse.Namespace) -> Config:

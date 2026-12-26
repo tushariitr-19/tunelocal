@@ -6,7 +6,7 @@ from collections.abc import Sequence
 from pathlib import Path
 
 from tunelocal import __version__
-from tunelocal.commands import run_baseline, run_check, run_compare, run_init, run_train
+from tunelocal.commands import run_baseline, run_chat, run_check, run_compare, run_init, run_train
 from tunelocal.config import CONFIG_FILE
 from tunelocal.errors import UserError
 
@@ -85,21 +85,16 @@ def build_parser() -> argparse.ArgumentParser:
             "which were not used for training or for choosing the best version."
         ),
     )
-    compare.add_argument(
-        "project",
-        nargs="?",
-        type=Path,
-        default=Path("."),
-        help="the folder that holds your data and runs (default: the current folder)",
-    )
-    compare.add_argument(
-        "--run",
-        dest="run_folder",
-        type=Path,
-        metavar="FOLDER",
-        help="compare this training run instead of the latest one",
-    )
+    _add_run_options(compare)
     compare.set_defaults(run=run_compare)
+
+    chat = commands.add_parser(
+        "chat",
+        help="talk to your tuned model",
+        description="Type messages and see how your tuned model answers. Nothing is saved.",
+    )
+    _add_run_options(chat)
+    chat.set_defaults(run=run_chat)
     return parser
 
 
@@ -112,6 +107,23 @@ def _add_config_options(parser: argparse.ArgumentParser) -> None:
         "--config", type=Path, help=f"the settings file (default: {CONFIG_FILE} next to the data)"
     )
     parser.add_argument("--model", help="use this model instead of the one in the settings file")
+
+
+def _add_run_options(parser: argparse.ArgumentParser) -> None:
+    parser.add_argument(
+        "project",
+        nargs="?",
+        type=Path,
+        default=Path("."),
+        help="the folder that holds your data and runs (default: the current folder)",
+    )
+    parser.add_argument(
+        "--run",
+        dest="run_folder",
+        type=Path,
+        metavar="FOLDER",
+        help="use this training run instead of the latest one",
+    )
 
 
 def main(argv: Sequence[str] | None = None) -> int:
