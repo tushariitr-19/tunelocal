@@ -89,6 +89,8 @@ You need [uv](https://docs.astral.sh/uv/getting-started/installation/) and a Mac
 uv tool install git+https://github.com/tushariitr-19/tunelocal
 ```
 
+If your terminal then says `command not found: tunelocal`, run `uv tool update-shell` and open a new terminal.
+
 Create a folder with the sample data and a settings file:
 
 ```bash

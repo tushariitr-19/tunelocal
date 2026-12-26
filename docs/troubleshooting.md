@@ -1,5 +1,13 @@
 # Troubleshooting
 
+## `command not found: tunelocal`
+
+Your terminal doesn't know where uv puts installed tools. Run this once, then open a new terminal:
+
+```bash
+uv tool update-shell
+```
+
 ## The Mac becomes slow or runs out of memory
 
 Close other apps, then lower the memory use:
